@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Staff Salary Manager</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+
+            <h1>💼 Staff Salary Manager</h1>
+
+            <p class="subtitle">Daily Sales & Commission Tracker</p>
+
+        </header>
+
+        <!-- Dashboard -->
+
+        <section class="dashboard">
+
+            <div class="dash-card">
+
+                <h2>👤 Uzzal</h2>
+
+                <div class="item">
+                    <span>Today</span>
+                    <strong id="uzzalToday">0</strong>
+                </div>
+
+                <div class="item">
+                    <span>Month</span>
+                    <strong id="uzzalMonth">0</strong>
+                </div>
+
+                <div class="item">
+                    <span>Total</span>
+                    <strong id="uzzalSell">0</strong>
+                </div>
+
+                <div class="item">
+                    <span>Salary</span>
+                    <strong id="uzzalSalary">0</strong>
+                </div>
+
+            </div>
+
+            <div class="dash-card">
+
+                <h2>👤 Khorshed</h2>
+
+                <div class="item">
+                    <span>Today</span>
+                    <strong id="khorshedToday">0</strong>
+                </div>
+
+                <div class="item">
+                    <span>Month</span>
+                    <strong id="khorshedMonth">0</strong>
+                </div>
+
+                <div class="item">
+                    <span>Total</span>
+                    <strong id="khorshedSell">0</strong>
+                </div>
+
+                <div class="item">
+                    <span>Salary</span>
+                    <strong id="khorshedSalary">0</strong>
+                </div>
+
+            </div>
+
+            <div class="dash-card">
+
+                <h2>👤 Mofijul</h2>
+
+                <div class="item">
+                    <span>Today</span>
+                    <strong id="mofijulToday">0</strong>
+                </div>
+
+                <div class="item">
+                    <span>Month</span>
+                    <strong id="mofijulMonth">0</strong>
+                </div>
+
+                <div class="item">
+                    <span>Total</span>
+                    <strong id="mofijulSell">0</strong>
+                </div>
+
+                <div class="item">
+                    <span>Salary</span>
+                    <strong id="mofijulSalary">0</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Staff Tabs -->
+
+        <div class="tabs">
+
+            <button class="tab active" data-staff="uzzal">
+                Uzzal
+            </button>
+
+            <button class="tab" data-staff="khorshed">
+                Khorshed
+            </button>
+
+            <button class="tab" data-staff="mofijul">
+                Mofijul
+            </button>
+
+        </div>
+
+        <!-- Month Filter -->
+
+        <div class="filter-box">
+
+            <label for="monthFilter">📅 Month</label>
+
+            <input type="month" id="monthFilter">
+
+        </div>
+
+        <!-- Entry Card -->
+
+        <div class="card">
+
+            <div class="form-group">
+
+                <label>📅 Date</label>
+
+                <input type="date" id="date">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>💰 Sell Amount</label>
+
+                <input type="number" id="sell" placeholder="Enter Sell Amount">
+
+            </div>
+
+            <button id="saveBtn">
+                💾 Save Entry
+            </button>
+
+        </div>
+
+        <!-- History -->
+
+        <div class="history-card">
+
+            <div class="card-title">
+
+                <h2>📋 Sales History</h2>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Date</th>
+
+                            <th>Sell</th>
+
+                            <th>Salary</th>
+
+                            <th>Action</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="tableBody">
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <!-- Summary -->
+
+        <div class="summary">
+
+            <div class="summary-card">
+
+                <h3>Total Sell</h3>
+
+                <h2 id="totalSell">0</h2>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h3>Total Salary</h3>
+
+                <h2 id="totalSalary">0</h2>
+
+            </div>
+
+        </div>
+
+        <button id="logoutBtn">Logout</button>
+    </div>
+
+
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="app.js"></script>
+
+</body>
+
+</html>
